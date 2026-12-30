@@ -4,7 +4,7 @@ FarmShift is a minimal, farmer-first prototype for the 2026 NASA Space Apps Chal
 
 ## Current prototype
 
-- Clean, Pinterest-inspired card layout
+- Clean card layout
 - Location search and browser geolocation
 - 10-day weather forecast through Open-Meteo
 - NASA POWER recent meteorological context
